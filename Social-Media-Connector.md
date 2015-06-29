@@ -40,5 +40,5 @@ If you need any other assistance then you can reach me:
 
 >Skype Me: gauravvashishtha
 
-------
+---
 This plugin is developed and managed by Gaurav Vashishtha.
