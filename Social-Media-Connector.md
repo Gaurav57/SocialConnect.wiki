@@ -36,7 +36,9 @@ Here is list of social sites for which you can use this plugin:
 
 If you need any other assistance then you can reach me:
 
-*email: vashishtha.gaurav5@gmail.com
-*skype: gauravvashishtha
+>Email Me: vashishtha.gaurav5@gmail.com
 
+>Skype Me: gauravvashishtha
+
+------
 This plugin is developed and managed by Gaurav Vashishtha.
